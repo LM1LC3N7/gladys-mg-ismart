@@ -97,3 +97,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The ported logic comes from an MIT project, credited
 in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped in the
 Docker image).
+
+MG and its logo are trademarks of their respective owner.

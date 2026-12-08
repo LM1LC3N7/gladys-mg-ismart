@@ -173,3 +173,5 @@ Une commande à la fois par voiture. L'intégration n'envoie jamais de code
 
 Portage de [saic-ismart-client-ng](https://github.com/SAIC-iSmart-API/saic-python-client-ng)
 (SAIC-iSmart-API, MIT, version 0.10.0). Licence Apache-2.0.
+
+MG et son logo sont des marques de leur titulaire.

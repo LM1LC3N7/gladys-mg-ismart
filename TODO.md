@@ -200,3 +200,4 @@ false`, never in the logs nor in `/data`.
 - **Public app constants** in `src/constants.js` (the OAuth client
   `sword:sword_secret`, the tenant, the gateway), as in the reference: they
   identify the app, not the user.
+- 2026-12-08 — Logo: permitted; Organization logo declared by https://www.mgmotor.eu (JSON-LD, https://mgmotor-next.imgix.net/MG-black-standalone-logo_1200x1200.png, saved as is); no logo or trademark rule found on the site; https://www.mgmotor.eu/impressum names SAIC Motor Europe B.V. (MG Motor Europe) but does not state who owns the marks, so the notice says 'their respective owner'.

@@ -162,3 +162,5 @@ e-mail): it signs in with the e-mail and the password only.
 
 Ported from [saic-ismart-client-ng](https://github.com/SAIC-iSmart-API/saic-python-client-ng)
 (SAIC-iSmart-API, MIT, version 0.10.0). Apache-2.0 license.
+
+MG and its logo are trademarks of their respective owner.

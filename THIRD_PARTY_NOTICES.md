@@ -65,3 +65,5 @@ app out), then stops with spaced new tries; a command is never retried after
 a failure and is only sent after a fresh read of the car; a car that does not
 answer is read again less and less often (up to once a day); a 429 and the
 stops are kept in `/data`; values out of range are dropped.
+
+MG and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by MG Motor or SAIC Motor.
